@@ -45,57 +45,103 @@ I enjoy solving problems, developing applications, and continuously improving my
 
 ## 🚀 Featured Projects
 
-### 1. RetailFlow BD
-A POS and business intelligence platform concept designed for small and medium-sized retailers in Bangladesh.
+<p align="center">
+  <i>A selection of projects showcasing my experience in full-stack development, Android engineering, AI integration, and database design.</i>
+</p>
 
-**Highlights:**
-- Retail sales and inventory management.
-- Business analytics and reporting.
-- Barcode and receipt management.
-- Digital payment integration concepts.
-- Customer and credit management.
+---
 
-**Technologies:** HTML, CSS, JavaScript, Python.
+### 🤖 01. FactCheck AI
+**Real-Time Bilingual Fact-Checking & Rumor Verification Platform**
 
-### 2. Hospital Management System
-A Java-based desktop application designed to manage hospital operations.
+<a href="https://github.com/porag-0/Factcheck-AI">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
 
-**Highlights:**
-- Doctor and patient management.
-- Appointment scheduling.
-- Department management.
-- Billing and reporting.
-- Login and navigation management.
+An AI-powered platform designed to verify news, social media claims, forwarded messages, and screenshots in both Bengali and English using live news sources and AI-powered analysis.
 
-**Technologies:** Java, Swing, OOP.
+**Key Features**
+- 🌐 Bilingual verification (Bangla & English).
+- 🔎 Live news retrieval and rumor radar.
+- 🖼️ Screenshot and image-based claim verification.
+- 🤖 AI-generated structured verdicts and trust scores.
+- 📊 Sub-claim analysis and evidence-based reports.
+- 📚 Verification history with browser storage.
+- 🔗 Clickable reference sources for transparency.
 
-### 3. FactCheck-AI
-An AI-powered fact-checking application designed to help users verify information.
+**Technology Stack**
 
-**Technologies:** Python, FastAPI, AI integration.
+`React 19` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express` `Google Gemini API` `Google News RSS`
 
-### 4. Job Recruitment Portal
-A full-stack recruitment platform connecting job seekers and employers.
+---
 
-**Highlights:**
-- Job listings and applications.
-- User authentication.
-- Recruitment management.
-- Database-driven functionality.
+### 📱 02. TaskFlow
+**Offline-First Android Task & Workflow Management Application**
 
-**Technologies:** React, TypeScript, Node.js, MySQL.
+<a href="https://github.com/porag-0/TaskFlow">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/porag-0/TaskFlow/blob/main/TaskFlow.apk">
+  <img src="https://img.shields.io/badge/DOWNLOAD_APK-34A853?style=for-the-badge&logo=android&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" />
 
-### 5. FoodBridge
-A software engineering project focused on connecting food donors with recipients to reduce food waste.
+A modern Android productivity application built to organize daily tasks and workflows with offline-first functionality, smart reminders, and a clean Material Design interface.
 
-**Highlights:**
-- Food donation management.
-- Donation claiming.
-- Pickup and delivery coordination.
-- Donation status tracking.
+**Key Features**
+- 📋 Task, subtask, and category management.
+- 📸 Camera capture and document attachments.
+- ⏰ Persistent alarm-style task reminders.
+- 🔔 Lock-screen notification actions and snoozing.
+- 🎨 Modern Material Design 3 interface.
+- 🗄️ Offline-first local database using Room.
+- 🔍 Task searching, filtering, and priority sorting.
+- 📊 Dashboard with due, overdue, and completed task summaries.
 
-**Technologies:** Software Engineering, UML, System Design.
+**Technology Stack**
 
+`Kotlin` `Jetpack Compose` `Material Design 3` `Room Database` `Android SDK` `Gradle`
+
+---
+
+### 💼 03. Job-Nest | TalentNexus
+**Full-Stack Job Recruitment & Management Platform**
+
+<a href="https://github.com/porag-0/Job-Nest">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://job-nest.up.railway.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=railway&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+
+A full-stack recruitment platform connecting candidates and recruiters through a database-driven application. The project demonstrates practical software development alongside advanced relational database management concepts.
+
+**Key Features**
+- 👤 Candidate and recruiter management.
+- 💼 Job posting and application management.
+- 🔐 Authentication and role-based authorization.
+- 🗃️ Relational database design and normalization up to 3NF.
+- 🔍 Advanced SQL queries, joins, and full-text search.
+- ⚙️ Stored procedures, functions, and database triggers.
+- 📊 Database views and application analytics.
+- 🔒 Password hashing and parameterized SQL queries.
+
+**Technology Stack**
+
+`React` `TypeScript` `Node.js` `Express.js` `MySQL 8` `JWT` `SQL` `Vite`
+
+---
+
+<p align="center">
+  <b>💡 Building practical solutions through code, creativity, and continuous learning.</b>
+</p>
 ---
 
 ## 🏆 Achievements & Experience
