@@ -22,7 +22,7 @@ I enjoy solving problems, developing applications, and continuously improving my
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
----
+
 
 ## 🛠️ Tech Stack & Tools
 
@@ -51,7 +51,7 @@ I enjoy solving problems, developing applications, and continuously improving my
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma" />
 </p>
 
----
+
 
 ## 🚀 Featured Projects
 
@@ -59,7 +59,7 @@ I enjoy solving problems, developing applications, and continuously improving my
   <i>A selection of projects showcasing my experience in full-stack development, Android engineering, AI integration, and database design.</i>
 </p>
 
----
+
 
 ### 🤖 01. FactCheck AI
 **Real-Time Bilingual Fact-Checking & Rumor Verification Platform**
@@ -86,7 +86,7 @@ An AI-powered platform designed to verify news, social media claims, forwarded m
 
 `React 19` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express` `Google Gemini API` `Google News RSS`
 
----
+
 
 ### 📱 02. TaskFlow
 **Offline-First Android Task & Workflow Management Application**
@@ -116,7 +116,7 @@ A modern Android productivity application built to organize daily tasks and work
 
 `Kotlin` `Jetpack Compose` `Material Design 3` `Room Database` `Android SDK` `Gradle`
 
----
+
 
 ### 💼 03. Job-Nest | TalentNexus
 **Full-Stack Job Recruitment & Management Platform**
@@ -162,7 +162,7 @@ A full-stack recruitment platform connecting candidates and recruiters through a
 - Academic experience in software engineering and system design.
 - Continuous learning through practical development and problem-solving.
 
----
+
 
 ## 📊 GitHub Statistics
 
@@ -175,7 +175,7 @@ A full-stack recruitment platform connecting candidates and recruiters through a
   <img width="75%" src="https://streak-stats.demolab.com?user=porag-0&theme=transparent&hide_border=true" />
 </p>
 
----
+
 
 ## 🎯 Current Interests
 
@@ -186,7 +186,7 @@ A full-stack recruitment platform connecting candidates and recruiters through a
 - Artificial Intelligence Integration
 - Building useful real-world applications
 
----
+
 
 ## 🤝 Let's Connect
 
@@ -204,7 +204,7 @@ I'm always interested in connecting with developers, learning from others, and c
   </a>
 </p>
 
----
+
 
 <p align="center">
   <i>"Always learning, always building, always improving."</i>
