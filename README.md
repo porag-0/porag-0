@@ -57,7 +57,7 @@ A POS and business intelligence platform concept designed for small and medium-s
 
 **Technologies:** HTML, CSS, JavaScript, Python.
 
-### 2. DIU Hospital Management System
+### 2. Hospital Management System
 A Java-based desktop application designed to manage hospital operations.
 
 **Highlights:**
