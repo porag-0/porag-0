@@ -11,7 +11,17 @@ I enjoy solving problems, developing applications, and continuously improving my
 - 🧩 Enjoy competitive programming and problem-solving.
 - 🌱 Continuously learning and improving.
 - 🤝 Open to collaboration, internships, and development opportunities.
-
+<p>
+  <a href="https://github.com/porag-0">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/moktadur-rahman-porag/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:moktadur.rahman.porag@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 ---
 
 ## 🛠️ Tech Stack & Tools
