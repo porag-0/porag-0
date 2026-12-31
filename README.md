@@ -108,7 +108,7 @@ A modern Android productivity application designed to organize daily tasks and w
 <tr>
 <td width="50%" valign="top">
 
-### 💼 [Job-Nest](https://github.com/porag-0/Job-Nest)
+### 💼 [Job-Nest | TalentNexus](https://github.com/porag-0/Job-Nest)
 
 **Full-Stack Job Recruitment Platform**
 
@@ -131,29 +131,35 @@ A database-driven recruitment platform connecting candidates and recruiters thro
 </td>
 <td width="50%" valign="top">
 
-### 🌟 More Projects
+### 🛒 [RetailFlow BD](https://github.com/porag-0/RetailFlowBD)
 
-**Exploring, Building & Learning**
+**Bilingual Retail POS & Business Management Platform**
 
-Beyond these featured projects, I continuously explore new ideas and develop practical applications to strengthen my software engineering skills.
+A comprehensive retail management platform built for Bangladeshi businesses, combining point-of-sale operations, inventory intelligence, accounting, customer credit management, and AI-powered business insights.
 
-**Areas of Interest**
-- Full-Stack Web Development.
-- Android Application Development.
-- AI-powered Applications.
-- Database-driven Software Systems.
-- Software Architecture and Design.
+**Key Features**
+- POS, billing, barcode and product management.
+- Multi-branch inventory and stock tracking.
+- Bakir Khata and customer credit management.
+- bKash, Nagad, Rocket and courier integrations.
+- Double-entry accounting and financial reporting.
+- WhatsApp digital receipts.
+- AI-powered business assistant and demand forecasting.
+- Offline-first synchronization, PWA and Android application.
 
-[↗ Explore All Repositories](https://github.com/porag-0?tab=repositories)
+**Technologies**
+
+`React 19` `TypeScript` `Tailwind CSS 4` `Node.js` `Express` `Firebase` `Firestore` `Java` `Android`
+
+[↗ View Repository](https://github.com/porag-0/RetailFlowBD) · [↗ Live Application](https://retailflow-bd.ai.studio)
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <b>Building practical solutions through code, creativity, and continuous learning.</b>
+  <b>💡 Building practical solutions through code, creativity, and continuous learning.</b>
 </p>
-
 ## 🏆 Achievements & Experience
 
 - Two-time university programming contest finalist.
