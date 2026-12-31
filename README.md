@@ -160,6 +160,7 @@ A comprehensive retail management platform built for Bangladeshi businesses, com
 <p align="center">
   <b>💡 Building practical solutions through code, creativity, and continuous learning.</b>
 </p>
+
 ## 🏆 Achievements & Experience
 
 - Two-time university programming contest finalist.
