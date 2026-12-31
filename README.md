@@ -108,7 +108,7 @@ A modern Android productivity application designed to organize daily tasks and w
 <tr>
 <td width="50%" valign="top">
 
-### 💼 [Job-Nest | TalentNexus](https://github.com/porag-0/Job-Nest)
+### 💼 [Job-Nest](https://github.com/porag-0/Job-Nest)
 
 **Full-Stack Job Recruitment Platform**
 
